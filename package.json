@@ -1,0 +1,30 @@
+{
+  "name": "vatpulse-x402",
+  "version": "1.0.0",
+  "description": "Zero-API-key EU VIES VAT Reverse-Charge Verification, ISO 13616 IBAN/BIC/SEPA Validator & ECB EuroFX EU Invoice Compliance API via Base USDC x402 & MCP.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "vatpulse-x402": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "eu-vat",
+    "vies",
+    "iban",
+    "sepa",
+    "bic",
+    "ecb",
+    "compliance",
+    "reverse-charge",
+    "fintech",
+    "ai-agent",
+    "mcp",
+    "x402",
+    "usdc"
+  ],
+  "license": "MIT"
+}
