@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.gewenbo01-debug/vatpulse-x402",
-  "description": "Zero-key EU VIES VAT reverse-charge verification, ISO 13616 IBAN/SEPA validation & ECB EuroFX EU invoice compliance MCP.",
+  "description": "Zero-key EU VIES VAT check, ISO 13616 IBAN/SEPA validator & ECB EuroFX invoice compliance MCP.",
   "repository": {
     "url": "https://github.com/gewenbo01-debug/vatpulse-x402",
     "source": "github"
