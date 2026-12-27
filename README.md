@@ -1,5 +1,7 @@
 # VatPulse x402 · Zero-Key EU VIES VAT, IBAN/SEPA & ECB EuroFX Compliance API
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-vatpulse-x402-e36a0ba7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-vatpulse-x402-e36a0ba7)
+
 Verify EU 27 + XI VAT IDs live via the European Commission VIES REST API, validate ISO 13616 IBANs with Mod-97 & 36-country SEPA reachability + OpenIBAN BIC enrichment, and compute EU B2B reverse-charge invoice compliance using official ECB daily EuroFX rates—without API keys.
 
 ## Links
